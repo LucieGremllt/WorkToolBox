@@ -14,7 +14,7 @@ void CalculatorTests() {
 	assert(calculator.power(2, 3) == 8);
 
 	//Resolving an expression
-	std::string expr = "(2^2+3)*2.5";
-	assert(calculator.calculate(expr) == "17.500000");
+	std::string expr = "(2^2+3)*(-2.5)";
+	assert(calculator.calculate(expr) == "-17.500000");
 }
 

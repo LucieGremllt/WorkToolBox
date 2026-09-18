@@ -16,8 +16,13 @@ std::vector<Token> parseExpr(const std::string& expr) {
 				element.push_back(character);
 			}
 			else {
-				elements.push_back(getToken(element));
-				element = character;
+				if (getType(element.back()) == minus && getType(character) == num && getType(elements[elements.size() - 1].str.back()) != num) {
+					element.push_back(character);
+				}
+				else {
+					elements.push_back(getToken(element));
+					element = character;
+				}
 			}
 		}
 	}

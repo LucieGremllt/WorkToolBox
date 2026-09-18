@@ -38,6 +38,12 @@ std::string Calculator::calculate(const std::string& expression) {
 	int index;
 	if (ParsedExpr.size() == 1)
 		result = std::stod(ParsedExpr[0].str);
+	if (EnoughParenthesis(ParsedExpr) > 0) {
+		return "Not enough right parenthesis";
+	}
+	if (EnoughParenthesis(ParsedExpr) < 0) {
+		return "Not enough left parenthesis";
+	}
 	while (ParsedExpr.size() > 1) {
 		std::vector<int> e = uselessParenthesis(ParsedExpr);
 		while (e.size() > 1) {
@@ -133,4 +139,21 @@ std::vector<int> uselessParenthesis(const std::vector<Token> expr) {
 	}
 	index.push_back(-1);
 	return index;
+}
+
+int EnoughParenthesis(const std::vector<Token> expr) {
+	int count=0;
+	for (int i = 0;i < expr.size();i++) {
+		switch (expr[i].type) {
+		case lparenthesis:
+			count++;
+			break;
+		case rparenthesis:
+			count--;
+			break;
+		default:
+			break;
+		}
+	}
+	return count;
 }

@@ -21,7 +21,7 @@
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
-    <ProjectGuid>{A48E9149-51CB-C5A8-4BC9-30EC055AC331}</ProjectGuid>
+    <ProjectGuid>{AD855996-1F13-4000-839D-16A5B2EA2F12}</ProjectGuid>
     <RootNamespace>WorkToolBoxTests</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>

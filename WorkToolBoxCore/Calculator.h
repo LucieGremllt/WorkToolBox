@@ -40,3 +40,6 @@ int getFirstToken(const std::vector<Token> expr);
 * @return a vector with the index of both parenthesis of this is the case, or a vector with only -1
 */
 std::vector<int> uselessParenthesis(const std::vector<Token> expr);
+
+
+int EnoughParenthesis(const std::vector<Token> expr);

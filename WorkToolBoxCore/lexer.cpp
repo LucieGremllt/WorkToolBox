@@ -34,7 +34,7 @@ CalculusDataType getType(char c) {
 Token getToken(std::string p) {
 	Token token;
 	token.str = p;
-	token.type = getType(p.at(0));
+	token.type = getType(p.back());
 	token.level = 0;
 	return token;
 }
