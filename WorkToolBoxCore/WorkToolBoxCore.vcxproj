@@ -140,13 +140,21 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Calculator.cpp" />
+    <ClCompile Include="Card.cpp" />
+    <ClCompile Include="FlashcardsService.cpp" />
     <ClCompile Include="lexer.cpp" />
     <ClCompile Include="Parser.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Calculator.h" />
+    <ClInclude Include="Card.h" />
+    <ClInclude Include="FlashcardsService.h" />
+    <ClInclude Include="ICardRepository.h" />
     <ClInclude Include="lexer.h" />
     <ClInclude Include="Parser.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Application.db" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

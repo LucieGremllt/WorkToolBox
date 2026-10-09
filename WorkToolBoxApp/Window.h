@@ -7,6 +7,7 @@
 
 class QPushButton;
 class CalculatorWindow;
+class FlashcardsWindow;
 
 class Window : public QWidget
 {
@@ -17,10 +18,11 @@ public:
 
 private slots:
     void openCalculator();
-
+    void openFlashcards();
 private:
     QPushButton* button;
     CalculatorWindow* calculatorWindow = nullptr;
+    FlashcardsWindow* flashcardsWindow = nullptr;
 };
 
 #endif

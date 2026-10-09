@@ -14,9 +14,6 @@ CalculatorWindow::CalculatorWindow(QWidget* parent) : QWidget(parent)
 
     this->setWindowTitle("Calculator");
 
-    countResults = 0;
-
-
     QFont ButtonFont;
     ButtonFont.setPointSize(18);
     QFont DisplayFont1;

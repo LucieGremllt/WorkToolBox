@@ -19,6 +19,24 @@
     <Filter Include="Fichiers sources\Calculator">
       <UniqueIdentifier>{e81b75f4-5f14-4866-a2a5-189f21af2aba}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Fichiers sources\Flashcards">
+      <UniqueIdentifier>{fd580703-d68d-4166-8eae-b6c9bdc69367}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Fichiers d%27en-tête\Flashcards">
+      <UniqueIdentifier>{6fc390c8-94d4-4854-9e4e-c7270ae2d16b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Fichiers d%27en-tête\Data">
+      <UniqueIdentifier>{740e860b-f308-4f00-a2b2-55e74649e40d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Fichiers sources\Data">
+      <UniqueIdentifier>{7245989d-8923-4116-8f23-b0bb33290884}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Fichiers d%27en-tête\Service">
+      <UniqueIdentifier>{7539da71-2f86-47d7-b55d-8042e60329a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Fichiers sources\Service">
+      <UniqueIdentifier>{08191a97-1720-45f5-9096-e2944e0c0e2e}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Calculator.cpp">
@@ -29,6 +47,12 @@
     </ClCompile>
     <ClCompile Include="lexer.cpp">
       <Filter>Fichiers sources\Calculator</Filter>
+    </ClCompile>
+    <ClCompile Include="FlashcardsService.cpp">
+      <Filter>Fichiers sources\Service</Filter>
+    </ClCompile>
+    <ClCompile Include="Card.cpp">
+      <Filter>Fichiers sources\Flashcards</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -44,5 +68,19 @@
     <ClInclude Include="lexer.h">
       <Filter>Fichiers d%27en-tête\Calculator</Filter>
     </ClInclude>
+    <ClInclude Include="FlashcardsService.h">
+      <Filter>Fichiers d%27en-tête\Service</Filter>
+    </ClInclude>
+    <ClInclude Include="Card.h">
+      <Filter>Fichiers d%27en-tête\Flashcards</Filter>
+    </ClInclude>
+    <ClInclude Include="ICardRepository.h">
+      <Filter>Fichiers d%27en-tête\Data</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Application.db">
+      <Filter>Fichiers sources\Data</Filter>
+    </None>
   </ItemGroup>
 </Project>

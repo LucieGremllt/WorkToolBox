@@ -16,7 +16,6 @@ public:
 	explicit CalculatorWindow(QWidget* parent = 0);
 	void equalButtonClicked();
 private:
-	int countResults;
 	QLineEdit* MainDisplay;
 	QLineEdit* ResultDisplay;
 

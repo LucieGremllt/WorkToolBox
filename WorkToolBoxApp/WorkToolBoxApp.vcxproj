@@ -66,14 +66,22 @@
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
       <DisableSpecificWarnings>4996</DisableSpecificWarnings>
-      <AdditionalIncludeDirectories>C:\Users\lucie\Documents\Cours\BUT\Projets perso\C++\WorkToolBox\WorkToolBoxCore</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\lucie\Documents\Cours\BUT\Projets perso\C++\WorkToolBox\WorkToolBoxCore;C:\Qt\6.11.2\msvc2022_64\include</AdditionalIncludeDirectories>
     </ClCompile>
+    <Link>
+      <AdditionalDependencies>$(CoreLibraryDependencies);%(AdditionalDependencies);Qt6Sql.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:\Qt\6.11.2\msvc2022_64\lib</AdditionalLibraryDirectories>
+    </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <ClCompile>
       <DisableSpecificWarnings>4996</DisableSpecificWarnings>
-      <AdditionalIncludeDirectories>C:\Users\lucie\Documents\Cours\BUT\Projets perso\C++\WorkToolBox\WorkToolBoxCore</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\lucie\Documents\Cours\BUT\Projets perso\C++\WorkToolBox\WorkToolBoxCore;C:\Qt\6.11.2\msvc2022_64\include</AdditionalIncludeDirectories>
     </ClCompile>
+    <Link>
+      <AdditionalDependencies>$(CoreLibraryDependencies);%(AdditionalDependencies);Qt6Sql.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:\Qt\6.11.2\msvc2022_64\lib</AdditionalLibraryDirectories>
+    </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'" Label="Configuration">
     <ClCompile>
@@ -108,8 +116,12 @@
     <QtUic Include="WorkToolBoxApp.ui" />
     <QtMoc Include="WorkToolBoxApp.h" />
     <ClCompile Include="CalculatorWindow.cpp" />
+    <ClCompile Include="FlashcardsWindow.cpp" />
     <ClCompile Include="main.cpp" />
-    <ClCompile Include="window.cpp" />
+    <ClCompile Include="SQLCardRepository.cpp" />
+    <ClCompile Include="SQLDatabase.cpp" />
+    <ClCompile Include="SQLDatabase.h" />
+    <ClCompile Include="Window.cpp" />
     <ClCompile Include="WorkToolBoxApp.cpp" />
   </ItemGroup>
   <ItemGroup>
@@ -122,6 +134,12 @@
     <ProjectReference Include="..\WorkToolBoxCore\WorkToolBoxCore.vcxproj">
       <Project>{40f86c80-88d4-4ab7-b9ee-88883f16b6ac}</Project>
     </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="FlashcardsWindow.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="SQLCardRepository.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Condition="Exists('$(QtMsBuild)\qt.targets')">

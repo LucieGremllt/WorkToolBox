@@ -19,6 +19,12 @@
     <Filter Include="Fichiers sources\calculator">
       <UniqueIdentifier>{39705515-1386-4993-a872-2f0a9b8a3821}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Fichiers sources\Flashcards">
+      <UniqueIdentifier>{0c4d7d08-3483-476b-a41d-0b185c990396}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Fichiers d%27en-tête\Flashcards">
+      <UniqueIdentifier>{647bf8c6-b4ca-4e29-af4f-e5d62820aaf6}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
